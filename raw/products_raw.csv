@@ -1,0 +1,181 @@
+product_id,product_category,product_name
+P0001,Electronics,Product 001
+P0002,Electronics,Product 002
+P0003,Home & Kitchen,Product 003
+P0004,Home & Kitchen,Product 004
+P0005,Electronics,Product 005
+P0006,Beauty,Product 006
+P0007,Sports,Product 007
+P0008,Home & Kitchen,Product 008
+P0009,Home & Kitchen,Product 009
+P0010,Electronics,Product 010
+P0011,Electronics,Product 011
+P0012,Home & Kitchen,Product 012
+P0013,Sports,Product 013
+P0014,Fashion,Product 014
+P0015,Books,Product 015
+P0016,Fashion,Product 016
+P0017,Fashion,Product 017
+P0018,Toys,Product 018
+P0019,Home & Kitchen,Product 019
+P0020,Books,Product 020
+P0021,Toys,Product 021
+P0022,Sports,Product 022
+P0023,Books,Product 023
+P0024,Electronics,Product 024
+P0025,Toys,Product 025
+P0026,Sports,Product 026
+P0027,Home & Kitchen,Product 027
+P0028,Electronics,Product 028
+P0029,Books,Product 029
+P0030,Sports,Product 030
+P0031,Beauty,Product 031
+P0032,Beauty,Product 032
+P0033,Toys,Product 033
+P0034,Beauty,Product 034
+P0035,Electronics,Product 035
+P0036,Home & Kitchen,Product 036
+P0037,Home & Kitchen,Product 037
+P0038,Fashion,Product 038
+P0039,Books,Product 039
+P0040,Books,Product 040
+P0041,Fashion,Product 041
+P0042,Books,Product 042
+P0043,Beauty,Product 043
+P0044,Fashion,Product 044
+P0045,Electronics,Product 045
+P0046,Sports,Product 046
+P0047,Sports,Product 047
+P0048,Electronics,Product 048
+P0049,Sports,Product 049
+P0050,Books,Product 050
+P0051,Beauty,Product 051
+P0052,Sports,Product 052
+P0053,Beauty,Product 053
+P0054,Home & Kitchen,Product 054
+P0055,Electronics,Product 055
+P0056,Beauty,Product 056
+P0057,Books,Product 057
+P0058,Toys,Product 058
+P0059,Fashion,Product 059
+P0060,Fashion,Product 060
+P0061,Fashion,Product 061
+P0062,Sports,Product 062
+P0063,Beauty,Product 063
+P0064,Fashion,Product 064
+P0065,Books,Product 065
+P0066,Beauty,Product 066
+P0067,Sports,Product 067
+P0068,Sports,Product 068
+P0069,Home & Kitchen,Product 069
+P0070,Beauty,Product 070
+P0071,Electronics,Product 071
+P0072,Sports,Product 072
+P0073,Fashion,Product 073
+P0074,Fashion,Product 074
+P0075,Toys,Product 075
+P0076,Electronics,Product 076
+P0077,Books,Product 077
+P0078,Books,Product 078
+P0079,Sports,Product 079
+P0080,Home & Kitchen,Product 080
+P0081,Beauty,Product 081
+P0082,Fashion,Product 082
+P0083,Toys,Product 083
+P0084,Fashion,Product 084
+P0085,Sports,Product 085
+P0086,Fashion,Product 086
+P0087,Electronics,Product 087
+P0088,Fashion,Product 088
+P0089,Electronics,Product 089
+P0090,Toys,Product 090
+P0091,Toys,Product 091
+P0092,Sports,Product 092
+P0093,Beauty,Product 093
+P0094,Books,Product 094
+P0095,Fashion,Product 095
+P0096,Fashion,Product 096
+P0097,Sports,Product 097
+P0098,Home & Kitchen,Product 098
+P0099,Electronics,Product 099
+P0100,Home & Kitchen,Product 100
+P0101,Sports,Product 101
+P0102,Beauty,Product 102
+P0103,Sports,Product 103
+P0104,Home & Kitchen,Product 104
+P0105,Toys,Product 105
+P0106,Beauty,Product 106
+P0107,Books,Product 107
+P0108,Beauty,Product 108
+P0109,Sports,Product 109
+P0110,Fashion,Product 110
+P0111,Home & Kitchen,Product 111
+P0112,Home & Kitchen,Product 112
+P0113,Beauty,Product 113
+P0114,Books,Product 114
+P0115,Home & Kitchen,Product 115
+P0116,Sports,Product 116
+P0117,Fashion,Product 117
+P0118,Fashion,Product 118
+P0119,Sports,Product 119
+P0120,Electronics,Product 120
+P0121,Electronics,Product 121
+P0122,Sports,Product 122
+P0123,Books,Product 123
+P0124,Electronics,Product 124
+P0125,Toys,Product 125
+P0126,Fashion,Product 126
+P0127,Electronics,Product 127
+P0128,Beauty,Product 128
+P0129,Home & Kitchen,Product 129
+P0130,Toys,Product 130
+P0131,Sports,Product 131
+P0132,Beauty,Product 132
+P0133,Home & Kitchen,Product 133
+P0134,Sports,Product 134
+P0135,Electronics,Product 135
+P0136,Home & Kitchen,Product 136
+P0137,Home & Kitchen,Product 137
+P0138,Fashion,Product 138
+P0139,Fashion,Product 139
+P0140,Sports,Product 140
+P0141,Electronics,Product 141
+P0142,Beauty,Product 142
+P0143,Books,Product 143
+P0144,Home & Kitchen,Product 144
+P0145,Home & Kitchen,Product 145
+P0146,Electronics,Product 146
+P0147,Books,Product 147
+P0148,Electronics,Product 148
+P0149,Fashion,Product 149
+P0150,Toys,Product 150
+P0151,Fashion,Product 151
+P0152,Beauty,Product 152
+P0153,Home & Kitchen,Product 153
+P0154,Electronics,Product 154
+P0155,Home & Kitchen,Product 155
+P0156,Toys,Product 156
+P0157,Home & Kitchen,Product 157
+P0158,Electronics,Product 158
+P0159,Books,Product 159
+P0160,Beauty,Product 160
+P0161,Beauty,Product 161
+P0162,Books,Product 162
+P0163,Sports,Product 163
+P0164,Toys,Product 164
+P0165,Sports,Product 165
+P0166,Fashion,Product 166
+P0167,Toys,Product 167
+P0168,Sports,Product 168
+P0169,Home & Kitchen,Product 169
+P0170,Toys,Product 170
+P0171,Home & Kitchen,Product 171
+P0172,Electronics,Product 172
+P0173,Fashion,Product 173
+P0174,Toys,Product 174
+P0175,Electronics,Product 175
+P0176,Books,Product 176
+P0177,Books,Product 177
+P0178,Toys,Product 178
+P0179,Beauty,Product 179
+P0180,Home & Kitchen,Product 180

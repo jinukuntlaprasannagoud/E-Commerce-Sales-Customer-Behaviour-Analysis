@@ -1,0 +1,1901 @@
+customer_id,customer_city,customer_state,customer_segment
+C00001,Sao Paulo,BA,Returning
+C00002,Goiania,BA,New
+C00003,Florianopolis,GO,Returning
+C00004,Curitiba,MG,New
+C00005,Curitiba,RS,Returning
+C00006,Brasilia,MG,New
+C00007,Sao Paulo,MG,New
+C00008,Florianopolis,RJ,New
+C00009,Belo Horizonte,SP,Returning
+C00010,Sao Paulo,PE,Loyal
+C00011,Salvador,SP,New
+C00012,Recife,DF,New
+C00013,Goiania,SP,Loyal
+C00014,Goiania,GO,Returning
+C00015,Goiania,RS,New
+C00016,Goiania,BA,New
+C00017,Salvador,MG,Returning
+C00018,Rio de Janeiro,PR,Returning
+C00019,Brasilia,PR,Returning
+C00020,Curitiba,BA,Loyal
+C00021,Salvador,RS,Returning
+C00022,Porto Alegre,BA,New
+C00023,Rio de Janeiro,DF,New
+C00024,Recife,PR,New
+C00025,Goiania,RS,New
+C00026,Florianopolis,RJ,New
+C00027,Curitiba,RS,New
+C00028,Brasilia,RJ,Returning
+C00029,Salvador,RJ,New
+C00030,Curitiba,PE,New
+C00031,Curitiba,SP,Returning
+C00032,Belo Horizonte,PR,Returning
+C00033,Sao Paulo,DF,Returning
+C00034,Salvador,PE,Returning
+C00035,Brasilia,RJ,Returning
+C00036,Sao Paulo,RJ,New
+C00037,Brasilia,RS,New
+C00038,Brasilia,BA,Returning
+C00039,Belo Horizonte,PE,New
+C00040,Florianopolis,MG,New
+C00041,Rio de Janeiro,RJ,New
+C00042,Goiania,MG,New
+C00043,Goiania,DF,New
+C00044,Porto Alegre,SP,New
+C00045,Sao Paulo,RS,Returning
+C00046,Recife,RJ,Loyal
+C00047,Curitiba,RJ,New
+C00048,Brasilia,PE,Loyal
+C00049,Florianopolis,SP,New
+C00050,Goiania,RS,Loyal
+C00051,Goiania,PE,Loyal
+C00052,Rio de Janeiro,SC,New
+C00053,Porto Alegre,SP,Returning
+C00054,Curitiba,PR,Loyal
+C00055,Curitiba,PE,Loyal
+C00056,Sao Paulo,PR,Loyal
+C00057,Salvador,BA,Returning
+C00058,Rio de Janeiro,BA,New
+C00059,Goiania,SC,Returning
+C00060,Florianopolis,RJ,Returning
+C00061,Recife,DF,Returning
+C00062,Goiania,PE,New
+C00063,Porto Alegre,RJ,Returning
+C00064,Recife,DF,New
+C00065,Curitiba,DF,Returning
+C00066,Porto Alegre,GO,New
+C00067,Recife,RS,Returning
+C00068,Porto Alegre,PR,Returning
+C00069,Sao Paulo,DF,New
+C00070,Curitiba,RJ,Returning
+C00071,Goiania,DF,New
+C00072,Rio de Janeiro,PE,Loyal
+C00073,Curitiba,SC,Returning
+C00074,Rio de Janeiro,RS,New
+C00075,Florianopolis,BA,New
+C00076,Curitiba,SP,New
+C00077,Porto Alegre,PE,New
+C00078,Belo Horizonte,RS,Loyal
+C00079,Salvador,SP,Returning
+C00080,Florianopolis,GO,New
+C00081,Recife,SC,Loyal
+C00082,Curitiba,SC,New
+C00083,Rio de Janeiro,SP,Loyal
+C00084,Brasilia,GO,New
+C00085,Florianopolis,SC,Returning
+C00086,Goiania,GO,Loyal
+C00087,Sao Paulo,DF,New
+C00088,Porto Alegre,MG,Returning
+C00089,Goiania,MG,Loyal
+C00090,Brasilia,PE,New
+C00091,,BA,New
+C00092,Brasilia,PR,Returning
+C00093,Brasilia,MG,New
+C00094,Porto Alegre,SC,New
+C00095,Brasilia,GO,New
+C00096,Belo Horizonte,SP,Returning
+C00097,Belo Horizonte,BA,New
+C00098,Florianopolis,PE,New
+C00099,Florianopolis,MG,Returning
+C00100,Rio de Janeiro,MG,Returning
+C00101,Brasilia,DF,Returning
+C00102,Rio de Janeiro,SP,New
+C00103,Brasilia,RS,Loyal
+C00104,Sao Paulo,PR,Returning
+C00105,Goiania,GO,New
+C00106,Goiania,RJ,Loyal
+C00107,Goiania,PR,Returning
+C00108,Florianopolis,RJ,New
+C00109,Curitiba,GO,New
+C00110,Goiania,SC,Returning
+C00111,Belo Horizonte,PR,New
+C00112,Goiania,RS,New
+C00113,Salvador,RJ,New
+C00114,Curitiba,PE,New
+C00115,Salvador,SC,New
+C00116,Salvador,RS,Returning
+C00117,Sao Paulo,PR,New
+C00118,Rio de Janeiro,GO,New
+C00119,Belo Horizonte,GO,Returning
+C00120,Rio de Janeiro,PR,New
+C00121,Curitiba,RS,Returning
+C00122,Florianopolis,SC,New
+C00123,Florianopolis,SC,New
+C00124,Curitiba,BA,New
+C00125,Brasilia,SP,New
+C00126,Salvador,PR,New
+C00127,Sao Paulo,SC,Returning
+C00128,Goiania,PE,New
+C00129,Salvador,BA,Returning
+C00130,Florianopolis,RS,Returning
+C00131,Salvador,BA,New
+C00132,Salvador,RJ,Returning
+C00133,Sao Paulo,SP,New
+C00134,Salvador,SC,New
+C00135,Goiania,PE,New
+C00136,Porto Alegre,DF,Returning
+C00137,Florianopolis,BA,Loyal
+C00138,Sao Paulo,SP,New
+C00139,Porto Alegre,PE,Returning
+C00140,Curitiba,PR,Returning
+C00141,Recife,MG,New
+C00142,Belo Horizonte,DF,Returning
+C00143,Belo Horizonte,GO,Returning
+C00144,Curitiba,GO,Loyal
+C00145,Recife,MG,Loyal
+C00146,Brasilia,PE,New
+C00147,Sao Paulo,PR,New
+C00148,Belo Horizonte,BA,Returning
+C00149,Brasilia,GO,New
+C00150,Sao Paulo,SC,New
+C00151,Brasilia,RJ,Loyal
+C00152,Belo Horizonte,RS,New
+C00153,Recife,RS,New
+C00154,Belo Horizonte,PE,Returning
+C00155,Curitiba,GO,New
+C00156,Florianopolis,RS,New
+C00157,Rio de Janeiro,GO,Loyal
+C00158,Salvador,GO,New
+C00159,Salvador,RS,New
+C00160,Goiania,PR,New
+C00161,Recife,DF,Loyal
+C00162,Florianopolis,BA,New
+C00163,Curitiba,RJ,Returning
+C00164,Curitiba,GO,New
+C00165,Curitiba,BA,New
+C00166,Brasilia,BA,Loyal
+C00167,Porto Alegre,GO,Returning
+C00168,Rio de Janeiro,PE,Loyal
+C00169,Porto Alegre,RS,New
+C00170,Sao Paulo,PR,Returning
+C00171,Rio de Janeiro,RJ,Loyal
+C00172,Sao Paulo,SC,New
+C00173,Goiania,PR,New
+C00174,Goiania,RS,Loyal
+C00175,Florianopolis,SC,New
+C00176,Curitiba,PR,Returning
+C00177,Goiania,PR,Loyal
+C00178,Rio de Janeiro,PR,New
+C00179,Recife,MG,New
+C00180,Salvador,RJ,New
+C00181,Recife,DF,New
+C00182,Rio de Janeiro,SP,New
+C00183,Curitiba,RS,Returning
+C00184,Florianopolis,SC,New
+C00185,Curitiba,RJ,Returning
+C00186,Curitiba,SC,New
+C00187,Rio de Janeiro,GO,New
+C00188,Porto Alegre,SC,New
+C00189,Belo Horizonte,RS,Returning
+C00190,Porto Alegre,SP,New
+C00191,Florianopolis,DF,New
+C00192,Florianopolis,RS,Loyal
+C00193,Florianopolis,DF,Returning
+C00194,Porto Alegre,RJ,New
+C00195,Recife,RJ,Loyal
+C00196,Sao Paulo,GO,New
+C00197,Porto Alegre,PE,New
+C00198,Rio de Janeiro,DF,Returning
+C00199,Porto Alegre,GO,New
+C00200,Recife,MG,New
+C00201,Porto Alegre,PE,Returning
+C00202,Recife,SC,New
+C00203,Curitiba,RJ,Returning
+C00204,Florianopolis,RJ,Loyal
+C00205,Curitiba,DF,Returning
+C00206,Belo Horizonte,MG,Returning
+C00207,Goiania,GO,Returning
+C00208,Recife,RJ,Loyal
+C00209,Belo Horizonte,MG,New
+C00210,Goiania,MG,New
+C00211,Belo Horizonte,MG,Returning
+C00212,Goiania,SC,Returning
+C00213,Goiania,PE,New
+C00214,Curitiba,PE,Returning
+C00215,Goiania,GO,New
+C00216,Belo Horizonte,MG,Loyal
+C00217,Sao Paulo,PE,New
+C00218,Sao Paulo,BA,New
+C00219,Curitiba,BA,New
+C00220,Recife,GO,New
+C00221,Rio de Janeiro,GO,New
+C00222,Curitiba,PE,New
+C00223,Goiania,BA,New
+C00224,Belo Horizonte,SC,New
+C00225,Goiania,GO,New
+C00226,Porto Alegre,MG,New
+C00227,Brasilia,RS,New
+C00228,Salvador,SC,New
+C00229,Salvador,SP,New
+C00230,Rio de Janeiro,RS,New
+C00231,Curitiba,GO,New
+C00232,Brasilia,PE,Returning
+C00233,Sao Paulo,BA,Loyal
+C00234,Goiania,RS,Loyal
+C00235,Curitiba,PR,Returning
+C00236,Goiania,SC,Returning
+C00237,Florianopolis,BA,New
+C00238,Curitiba,SP,Returning
+C00239,Porto Alegre,BA,Returning
+C00240,Florianopolis,PR,Returning
+C00241,Rio de Janeiro,GO,Loyal
+C00242,Salvador,DF,New
+C00243,Sao Paulo,PE,Returning
+C00244,Florianopolis,SC,Returning
+C00245,Florianopolis,RS,New
+C00246,Sao Paulo,PR,Loyal
+C00247,Goiania,RJ,New
+C00248,Curitiba,PE,Loyal
+C00249,Goiania,DF,Returning
+C00250,Sao Paulo,DF,New
+C00251,Rio de Janeiro,RS,Returning
+C00252,Curitiba,RS,New
+C00253,Rio de Janeiro,DF,Returning
+C00254,Porto Alegre,BA,Returning
+C00255,Florianopolis,GO,Returning
+C00256,Rio de Janeiro,PR,Loyal
+C00257,Florianopolis,PR,New
+C00258,Rio de Janeiro,SC,New
+C00259,Rio de Janeiro,DF,New
+C00260,Salvador,RS,New
+C00261,Goiania,DF,New
+C00262,Rio de Janeiro,MG,New
+C00263,Belo Horizonte,PR,New
+C00264,Recife,PE,New
+C00265,Recife,PE,Loyal
+C00266,Salvador,PE,New
+C00267,Curitiba,RS,Loyal
+C00268,Porto Alegre,DF,New
+C00269,Florianopolis,PE,New
+C00270,Salvador,PE,Returning
+C00271,Belo Horizonte,SP,New
+C00272,Sao Paulo,GO,New
+C00273,Rio de Janeiro,PE,Returning
+C00274,Recife,GO,New
+C00275,Curitiba,MG,New
+C00276,Curitiba,GO,Returning
+C00277,Curitiba,RJ,New
+C00278,Goiania,PR,Returning
+C00279,Sao Paulo,SC,New
+C00280,Sao Paulo,PR,Loyal
+C00281,Belo Horizonte,SC,Returning
+C00282,Curitiba,MG,Loyal
+C00283,Florianopolis,SC,Returning
+C00284,Curitiba,SC,New
+C00285,Curitiba,SC,Returning
+C00286,Recife,MG,New
+C00287,Rio de Janeiro,RS,Returning
+C00288,Salvador,MG,Returning
+C00289,Salvador,PR,New
+C00290,Curitiba,BA,Loyal
+C00291,Brasilia,RS,New
+C00292,Belo Horizonte,PR,Returning
+C00293,Recife,MG,Returning
+C00294,Porto Alegre,MG,New
+C00295,Salvador,SC,Returning
+C00296,Salvador,DF,Returning
+C00297,Brasilia,MG,New
+C00298,Curitiba,DF,Returning
+C00299,,BA,New
+C00300,Sao Paulo,RJ,Returning
+C00301,Porto Alegre,RS,New
+C00302,Brasilia,SP,Loyal
+C00303,Sao Paulo,SP,Loyal
+C00304,Brasilia,RS,New
+C00305,Salvador,PR,New
+C00306,Rio de Janeiro,GO,Returning
+C00307,Porto Alegre,RJ,Returning
+C00308,Salvador,DF,New
+C00309,Porto Alegre,MG,New
+C00310,Rio de Janeiro,RJ,New
+C00311,Florianopolis,SC,Loyal
+C00312,Florianopolis,GO,New
+C00313,Rio de Janeiro,SC,Loyal
+C00314,Belo Horizonte,RJ,Returning
+C00315,Belo Horizonte,RJ,Loyal
+C00316,Florianopolis,RS,New
+C00317,Goiania,PR,New
+C00318,Goiania,PE,Loyal
+C00319,Recife,MG,Loyal
+C00320,Goiania,RJ,New
+C00321,Porto Alegre,PE,New
+C00322,Rio de Janeiro,RJ,New
+C00323,Florianopolis,SP,New
+C00324,Recife,PR,New
+C00325,Recife,PR,Loyal
+C00326,Belo Horizonte,SC,New
+C00327,Belo Horizonte,DF,Returning
+C00328,Sao Paulo,PE,New
+C00329,Rio de Janeiro,MG,New
+C00330,Salvador,PE,Returning
+C00331,Salvador,SC,New
+C00332,Porto Alegre,SP,Returning
+C00333,Porto Alegre,PE,New
+C00334,Brasilia,RJ,Loyal
+C00335,Curitiba,BA,Returning
+C00336,Brasilia,GO,Loyal
+C00337,Recife,MG,New
+C00338,Porto Alegre,MG,New
+C00339,Belo Horizonte,PR,New
+C00340,Recife,DF,Returning
+C00341,Florianopolis,MG,New
+C00342,Belo Horizonte,SC,New
+C00343,Florianopolis,PR,New
+C00344,Salvador,RJ,New
+C00345,Recife,GO,New
+C00346,Belo Horizonte,DF,New
+C00347,Recife,BA,New
+C00348,Recife,RJ,Returning
+C00349,Rio de Janeiro,RJ,New
+C00350,Rio de Janeiro,PR,New
+C00351,Salvador,BA,Returning
+C00352,Sao Paulo,BA,Returning
+C00353,Belo Horizonte,MG,New
+C00354,Curitiba,BA,Returning
+C00355,Recife,MG,Loyal
+C00356,Recife,SC,Returning
+C00357,Rio de Janeiro,GO,Loyal
+C00358,Brasilia,SC,Returning
+C00359,Sao Paulo,SP,New
+C00360,Goiania,PE,New
+C00361,Brasilia,SP,Returning
+C00362,Brasilia,PE,Loyal
+C00363,Belo Horizonte,SP,New
+C00364,Brasilia,BA,New
+C00365,Rio de Janeiro,RJ,Returning
+C00366,Salvador,SP,New
+C00367,Curitiba,SC,Returning
+C00368,Porto Alegre,GO,Returning
+C00369,Sao Paulo,RJ,Returning
+C00370,Goiania,PE,Loyal
+C00371,Porto Alegre,RS,Returning
+C00372,Florianopolis,RS,Returning
+C00373,Curitiba,MG,Returning
+C00374,Porto Alegre,PR,Returning
+C00375,Brasilia,RJ,Loyal
+C00376,Sao Paulo,PR,New
+C00377,Goiania,MG,Returning
+C00378,Goiania,SP,New
+C00379,Porto Alegre,RS,Loyal
+C00380,Belo Horizonte,SC,Returning
+C00381,Sao Paulo,GO,New
+C00382,Recife,RS,New
+C00383,Recife,RS,New
+C00384,Belo Horizonte,GO,Returning
+C00385,Sao Paulo,SC,New
+C00386,Rio de Janeiro,DF,New
+C00387,Sao Paulo,PE,Loyal
+C00388,Brasilia,DF,Returning
+C00389,Brasilia,PE,New
+C00390,Rio de Janeiro,PR,New
+C00391,Goiania,RS,Loyal
+C00392,Rio de Janeiro,RS,Returning
+C00393,Porto Alegre,MG,Returning
+C00394,Salvador,GO,New
+C00395,Goiania,GO,New
+C00396,Brasilia,DF,New
+C00397,Sao Paulo,RJ,Returning
+C00398,Rio de Janeiro,PR,New
+C00399,Belo Horizonte,MG,New
+C00400,Porto Alegre,DF,Returning
+C00401,Recife,MG,Loyal
+C00402,Goiania,RJ,Returning
+C00403,Porto Alegre,BA,New
+C00404,Recife,DF,Returning
+C00405,Curitiba,PE,New
+C00406,Salvador,SP,New
+C00407,Curitiba,RS,Returning
+C00408,Rio de Janeiro,RJ,New
+C00409,Recife,RS,Returning
+C00410,Sao Paulo,BA,Loyal
+C00411,Rio de Janeiro,MG,Loyal
+C00412,Belo Horizonte,SP,New
+C00413,Belo Horizonte,BA,New
+C00414,Rio de Janeiro,SP,New
+C00415,Sao Paulo,MG,New
+C00416,Florianopolis,SP,New
+C00417,Recife,SP,New
+C00418,,PR,Returning
+C00419,Belo Horizonte,DF,Returning
+C00420,Salvador,GO,Loyal
+C00421,Recife,SP,New
+C00422,Florianopolis,SP,New
+C00423,Goiania,RS,New
+C00424,Salvador,SC,New
+C00425,Curitiba,GO,New
+C00426,Rio de Janeiro,DF,Loyal
+C00427,Brasilia,RS,New
+C00428,Brasilia,RJ,New
+C00429,Sao Paulo,SP,Returning
+C00430,Goiania,RJ,Returning
+C00431,Sao Paulo,SP,Returning
+C00432,Goiania,DF,New
+C00433,Brasilia,MG,Returning
+C00434,Rio de Janeiro,DF,New
+C00435,Curitiba,BA,New
+C00436,Rio de Janeiro,BA,Returning
+C00437,Salvador,PR,Loyal
+C00438,Recife,DF,New
+C00439,Sao Paulo,SP,Returning
+C00440,Porto Alegre,SP,New
+C00441,Recife,PR,New
+C00442,Porto Alegre,RS,New
+C00443,Rio de Janeiro,BA,Returning
+C00444,Curitiba,GO,New
+C00445,Salvador,BA,Returning
+C00446,Florianopolis,MG,New
+C00447,Porto Alegre,RS,Loyal
+C00448,Recife,GO,Returning
+C00449,Salvador,MG,New
+C00450,Belo Horizonte,BA,New
+C00451,Recife,BA,New
+C00452,Recife,GO,Loyal
+C00453,Curitiba,GO,New
+C00454,Sao Paulo,PR,Returning
+C00455,Salvador,RS,New
+C00456,Salvador,RS,Returning
+C00457,Rio de Janeiro,PR,Returning
+C00458,Florianopolis,MG,Returning
+C00459,Brasilia,SC,Loyal
+C00460,Rio de Janeiro,MG,New
+C00461,Goiania,SC,Returning
+C00462,Rio de Janeiro,GO,New
+C00463,Goiania,PE,New
+C00464,Curitiba,RJ,Loyal
+C00465,Sao Paulo,GO,Returning
+C00466,Recife,SP,Returning
+C00467,Rio de Janeiro,RS,New
+C00468,Salvador,RJ,New
+C00469,Rio de Janeiro,RJ,New
+C00470,Recife,RJ,Returning
+C00471,Goiania,SP,New
+C00472,Brasilia,DF,New
+C00473,Curitiba,SP,New
+C00474,Curitiba,RS,New
+C00475,Florianopolis,SC,New
+C00476,Goiania,PE,New
+C00477,Brasilia,DF,Loyal
+C00478,Sao Paulo,RJ,Returning
+C00479,Florianopolis,PE,New
+C00480,Rio de Janeiro,SC,Returning
+C00481,Belo Horizonte,RJ,Returning
+C00482,Brasilia,PR,New
+C00483,Belo Horizonte,PE,New
+C00484,Goiania,RS,New
+C00485,Curitiba,RJ,New
+C00486,Belo Horizonte,DF,Returning
+C00487,Porto Alegre,PE,Loyal
+C00488,Salvador,PE,New
+C00489,Goiania,PE,Returning
+C00490,Florianopolis,DF,New
+C00491,Recife,PR,Returning
+C00492,Brasilia,RJ,Returning
+C00493,Goiania,SC,New
+C00494,Florianopolis,MG,New
+C00495,Belo Horizonte,PR,Returning
+C00496,Curitiba,SC,Loyal
+C00497,Rio de Janeiro,PE,New
+C00498,Porto Alegre,MG,New
+C00499,Recife,MG,New
+C00500,Curitiba,GO,Returning
+C00501,Rio de Janeiro,SP,Returning
+C00502,Florianopolis,BA,Returning
+C00503,Recife,GO,Returning
+C00504,Brasilia,BA,Loyal
+C00505,Belo Horizonte,RS,Returning
+C00506,Curitiba,DF,New
+C00507,Salvador,RS,Returning
+C00508,Belo Horizonte,GO,New
+C00509,Belo Horizonte,PR,New
+C00510,Belo Horizonte,SP,Loyal
+C00511,Recife,BA,Returning
+C00512,Goiania,SP,Loyal
+C00513,Brasilia,PE,New
+C00514,Brasilia,SC,Returning
+C00515,Recife,RS,Returning
+C00516,Rio de Janeiro,PR,New
+C00517,Brasilia,SC,New
+C00518,Sao Paulo,MG,Returning
+C00519,Curitiba,MG,New
+C00520,Salvador,PR,Loyal
+C00521,Porto Alegre,MG,New
+C00522,Rio de Janeiro,GO,New
+C00523,Rio de Janeiro,RJ,Returning
+C00524,Brasilia,DF,New
+C00525,Porto Alegre,RS,Loyal
+C00526,Porto Alegre,BA,Returning
+C00527,Recife,RJ,New
+C00528,Rio de Janeiro,RS,Returning
+C00529,Recife,GO,Returning
+C00530,Recife,MG,Returning
+C00531,Salvador,RJ,Returning
+C00532,Rio de Janeiro,BA,Returning
+C00533,Rio de Janeiro,RJ,Returning
+C00534,Belo Horizonte,RS,New
+C00535,Salvador,PR,Returning
+C00536,Rio de Janeiro,BA,Loyal
+C00537,Curitiba,SC,Returning
+C00538,Rio de Janeiro,SC,Returning
+C00539,Salvador,DF,New
+C00540,Sao Paulo,SP,Returning
+C00541,Goiania,RS,Loyal
+C00542,Sao Paulo,SP,New
+C00543,Rio de Janeiro,SP,New
+C00544,Rio de Janeiro,MG,Returning
+C00545,Brasilia,BA,Returning
+C00546,Sao Paulo,DF,Returning
+C00547,Curitiba,GO,New
+C00548,Salvador,SC,New
+C00549,Salvador,GO,Returning
+C00550,Florianopolis,RJ,Returning
+C00551,Brasilia,DF,Returning
+C00552,Porto Alegre,DF,Returning
+C00553,Brasilia,SP,Returning
+C00554,Porto Alegre,PR,Returning
+C00555,Recife,DF,Returning
+C00556,Salvador,PR,Returning
+C00557,Goiania,DF,Returning
+C00558,Brasilia,PE,New
+C00559,Goiania,PR,New
+C00560,Brasilia,SP,Returning
+C00561,Salvador,RS,Loyal
+C00562,Sao Paulo,MG,Returning
+C00563,Curitiba,PR,New
+C00564,Rio de Janeiro,BA,Returning
+C00565,Brasilia,PR,New
+C00566,Belo Horizonte,RJ,Returning
+C00567,Belo Horizonte,RS,Returning
+C00568,Belo Horizonte,SC,Returning
+C00569,Florianopolis,SP,Returning
+C00570,Salvador,MG,New
+C00571,Recife,DF,New
+C00572,Curitiba,SP,Loyal
+C00573,Belo Horizonte,PR,Returning
+C00574,Sao Paulo,MG,Returning
+C00575,Sao Paulo,RJ,New
+C00576,Porto Alegre,PR,New
+C00577,Recife,BA,New
+C00578,Salvador,RJ,New
+C00579,Brasilia,SP,New
+C00580,Rio de Janeiro,RJ,Loyal
+C00581,Sao Paulo,SC,Returning
+C00582,Brasilia,DF,New
+C00583,Rio de Janeiro,RJ,New
+C00584,Sao Paulo,RS,New
+C00585,Curitiba,RS,Returning
+C00586,Recife,RS,New
+C00587,Florianopolis,MG,Returning
+C00588,Sao Paulo,SP,Returning
+C00589,Brasilia,BA,New
+C00590,Brasilia,RS,Returning
+C00591,Brasilia,RS,Loyal
+C00592,Recife,MG,New
+C00593,Belo Horizonte,PE,New
+C00594,Recife,SC,Loyal
+C00595,Porto Alegre,PR,Loyal
+C00596,Brasilia,MG,Returning
+C00597,Salvador,DF,Returning
+C00598,Goiania,DF,New
+C00599,Florianopolis,SP,Returning
+C00600,Florianopolis,PE,Returning
+C00601,Florianopolis,SC,New
+C00602,Goiania,SP,Returning
+C00603,Goiania,GO,Loyal
+C00604,Rio de Janeiro,RJ,Returning
+C00605,Brasilia,SP,New
+C00606,Salvador,RJ,New
+C00607,Porto Alegre,PR,Loyal
+C00608,Salvador,SC,Loyal
+C00609,Recife,PR,Returning
+C00610,Brasilia,RJ,Returning
+C00611,Brasilia,RJ,New
+C00612,Curitiba,DF,New
+C00613,Goiania,PE,New
+C00614,Porto Alegre,GO,New
+C00615,Florianopolis,RJ,New
+C00616,Florianopolis,DF,Returning
+C00617,Belo Horizonte,SC,New
+C00618,Belo Horizonte,BA,New
+C00619,Sao Paulo,RJ,Returning
+C00620,Rio de Janeiro,PE,New
+C00621,Curitiba,PR,New
+C00622,Curitiba,SP,Returning
+C00623,Rio de Janeiro,MG,New
+C00624,Curitiba,PR,Returning
+C00625,Florianopolis,SP,Loyal
+C00626,Belo Horizonte,RS,New
+C00627,Porto Alegre,PR,Loyal
+C00628,Porto Alegre,PE,Loyal
+C00629,Salvador,SP,Returning
+C00630,Porto Alegre,BA,Returning
+C00631,Goiania,PE,Returning
+C00632,Porto Alegre,DF,Returning
+C00633,Curitiba,PE,Returning
+C00634,Porto Alegre,RJ,New
+C00635,Rio de Janeiro,DF,Loyal
+C00636,Florianopolis,PE,Returning
+C00637,Belo Horizonte,RS,Returning
+C00638,Belo Horizonte,PR,New
+C00639,Goiania,BA,New
+C00640,Recife,PR,Returning
+C00641,Florianopolis,MG,Returning
+C00642,Recife,PE,New
+C00643,Brasilia,PE,New
+C00644,Curitiba,RS,New
+C00645,Goiania,DF,Returning
+C00646,Porto Alegre,RS,New
+C00647,Curitiba,GO,Loyal
+C00648,Salvador,BA,New
+C00649,Recife,PR,New
+C00650,Brasilia,RJ,New
+C00651,Curitiba,SC,Returning
+C00652,Florianopolis,RS,Returning
+C00653,Belo Horizonte,MG,Returning
+C00654,Brasilia,RJ,Loyal
+C00655,Salvador,PE,New
+C00656,Salvador,RJ,Returning
+C00657,Goiania,GO,New
+C00658,Florianopolis,DF,New
+C00659,Sao Paulo,SP,New
+C00660,Belo Horizonte,BA,New
+C00661,Rio de Janeiro,BA,Returning
+C00662,Goiania,RS,Returning
+C00663,Sao Paulo,SC,Returning
+C00664,Belo Horizonte,PR,Returning
+C00665,Salvador,PR,Returning
+C00666,Florianopolis,PR,New
+C00667,Salvador,DF,New
+C00668,Brasilia,SC,New
+C00669,Recife,RS,Returning
+C00670,Rio de Janeiro,PE,Loyal
+C00671,Recife,DF,New
+C00672,Florianopolis,PE,Returning
+C00673,Florianopolis,GO,Returning
+C00674,Sao Paulo,RS,Returning
+C00675,Florianopolis,GO,Returning
+C00676,Goiania,RS,Returning
+C00677,Salvador,MG,Returning
+C00678,Sao Paulo,PR,Loyal
+C00679,Salvador,PE,New
+C00680,Recife,BA,Loyal
+C00681,Goiania,RS,New
+C00682,Rio de Janeiro,PR,Returning
+C00683,Recife,MG,New
+C00684,Recife,SC,New
+C00685,Rio de Janeiro,RS,New
+C00686,Brasilia,BA,New
+C00687,Curitiba,RS,New
+C00688,Salvador,RS,New
+C00689,Curitiba,PE,New
+C00690,Goiania,RS,New
+C00691,Recife,SP,Returning
+C00692,Goiania,RS,Loyal
+C00693,Recife,BA,Returning
+C00694,Recife,SP,New
+C00695,Sao Paulo,RS,New
+C00696,Belo Horizonte,RJ,Loyal
+C00697,Goiania,BA,New
+C00698,Salvador,GO,New
+C00699,Sao Paulo,PE,Loyal
+C00700,Sao Paulo,RS,Loyal
+C00701,Salvador,DF,New
+C00702,Florianopolis,MG,Returning
+C00703,Rio de Janeiro,GO,New
+C00704,Rio de Janeiro,BA,Returning
+C00705,Rio de Janeiro,GO,New
+C00706,Salvador,GO,New
+C00707,Sao Paulo,BA,Returning
+C00708,Salvador,MG,New
+C00709,Curitiba,BA,Returning
+C00710,Curitiba,DF,New
+C00711,Florianopolis,PE,Loyal
+C00712,Salvador,PE,Returning
+C00713,Goiania,RJ,Returning
+C00714,Goiania,BA,Returning
+C00715,Recife,RJ,New
+C00716,Goiania,SC,Returning
+C00717,Salvador,PE,New
+C00718,Curitiba,SP,Loyal
+C00719,Belo Horizonte,SC,Returning
+C00720,Salvador,PE,Loyal
+C00721,Rio de Janeiro,DF,Loyal
+C00722,Recife,RS,Loyal
+C00723,Brasilia,RJ,New
+C00724,Rio de Janeiro,PE,Loyal
+C00725,Goiania,PE,Returning
+C00726,Rio de Janeiro,BA,New
+C00727,Goiania,PE,Returning
+C00728,Sao Paulo,SP,New
+C00729,Curitiba,SC,New
+C00730,Florianopolis,SP,New
+C00731,Goiania,PE,New
+C00732,Curitiba,SC,Returning
+C00733,Recife,PE,Loyal
+C00734,Goiania,BA,Returning
+C00735,Belo Horizonte,SP,Returning
+C00736,Florianopolis,SP,New
+C00737,Goiania,RS,New
+C00738,Porto Alegre,GO,New
+C00739,Goiania,RJ,Returning
+C00740,Brasilia,DF,New
+C00741,Brasilia,MG,Returning
+C00742,Goiania,PR,Returning
+C00743,Florianopolis,MG,Returning
+C00744,Belo Horizonte,PR,Loyal
+C00745,Goiania,PR,New
+C00746,Porto Alegre,SP,Loyal
+C00747,Salvador,BA,Returning
+C00748,Porto Alegre,GO,Returning
+C00749,Porto Alegre,PE,Returning
+C00750,Rio de Janeiro,RS,Returning
+C00751,Recife,DF,Loyal
+C00752,Rio de Janeiro,DF,New
+C00753,Sao Paulo,PE,Returning
+C00754,Recife,RS,Returning
+C00755,Salvador,DF,New
+C00756,Curitiba,BA,Loyal
+C00757,Goiania,SP,New
+C00758,Porto Alegre,MG,Returning
+C00759,Rio de Janeiro,SC,New
+C00760,Goiania,RJ,New
+C00761,Rio de Janeiro,PR,Returning
+C00762,Salvador,GO,New
+C00763,Recife,RJ,New
+C00764,Recife,PR,New
+C00765,Porto Alegre,MG,Returning
+C00766,Goiania,BA,Returning
+C00767,Florianopolis,MG,Loyal
+C00768,Curitiba,PE,New
+C00769,Rio de Janeiro,SP,Returning
+C00770,Porto Alegre,PE,New
+C00771,Florianopolis,GO,Returning
+C00772,Recife,DF,New
+C00773,Sao Paulo,DF,New
+C00774,Goiania,RJ,New
+C00775,Brasilia,PE,Returning
+C00776,Recife,BA,Returning
+C00777,Curitiba,PE,New
+C00778,Rio de Janeiro,DF,Returning
+C00779,Belo Horizonte,BA,Returning
+C00780,Brasilia,RS,New
+C00781,Brasilia,RJ,Returning
+C00782,Florianopolis,RJ,Loyal
+C00783,Rio de Janeiro,RS,New
+C00784,,DF,Returning
+C00785,Curitiba,BA,New
+C00786,Salvador,PR,Returning
+C00787,Sao Paulo,MG,New
+C00788,Florianopolis,BA,Returning
+C00789,Salvador,SC,New
+C00790,Sao Paulo,PE,Returning
+C00791,Sao Paulo,GO,Loyal
+C00792,Curitiba,SC,New
+C00793,Goiania,PE,Loyal
+C00794,Brasilia,PR,Loyal
+C00795,Curitiba,PE,Loyal
+C00796,Belo Horizonte,RS,New
+C00797,Recife,RJ,Returning
+C00798,Curitiba,PR,New
+C00799,Porto Alegre,RJ,New
+C00800,Curitiba,RJ,Loyal
+C00801,Sao Paulo,DF,Returning
+C00802,Porto Alegre,GO,Returning
+C00803,Salvador,MG,New
+C00804,Recife,DF,Returning
+C00805,Goiania,SP,Returning
+C00806,Goiania,MG,New
+C00807,Salvador,GO,Loyal
+C00808,Rio de Janeiro,RS,New
+C00809,Porto Alegre,GO,New
+C00810,Recife,DF,Returning
+C00811,Sao Paulo,SP,Loyal
+C00812,Brasilia,SP,New
+C00813,Florianopolis,PE,New
+C00814,Belo Horizonte,BA,New
+C00815,Goiania,BA,Loyal
+C00816,Brasilia,PR,New
+C00817,Sao Paulo,PR,Returning
+C00818,Rio de Janeiro,SC,Loyal
+C00819,Florianopolis,BA,New
+C00820,Recife,RJ,Returning
+C00821,Sao Paulo,SC,Returning
+C00822,Florianopolis,SC,Returning
+C00823,Rio de Janeiro,RJ,New
+C00824,Florianopolis,RS,New
+C00825,Florianopolis,GO,New
+C00826,Sao Paulo,SC,Returning
+C00827,Florianopolis,RJ,Returning
+C00828,Brasilia,SP,New
+C00829,Brasilia,BA,New
+C00830,Sao Paulo,PR,Loyal
+C00831,Belo Horizonte,PE,New
+C00832,Belo Horizonte,BA,New
+C00833,Curitiba,PE,Returning
+C00834,Rio de Janeiro,MG,New
+C00835,Brasilia,PR,New
+C00836,Goiania,RJ,New
+C00837,Brasilia,BA,New
+C00838,Rio de Janeiro,RJ,Returning
+C00839,Sao Paulo,PR,Returning
+C00840,Recife,RS,Returning
+C00841,Belo Horizonte,RJ,New
+C00842,Florianopolis,SP,Returning
+C00843,Recife,BA,New
+C00844,Sao Paulo,PE,Returning
+C00845,Sao Paulo,RJ,New
+C00846,Sao Paulo,PR,Returning
+C00847,Rio de Janeiro,MG,New
+C00848,Sao Paulo,DF,New
+C00849,Brasilia,PR,Returning
+C00850,Florianopolis,PE,New
+C00851,Recife,MG,New
+C00852,Brasilia,SP,Returning
+C00853,Recife,BA,Returning
+C00854,Belo Horizonte,SC,New
+C00855,Belo Horizonte,PE,Loyal
+C00856,Brasilia,DF,Returning
+C00857,Belo Horizonte,DF,Loyal
+C00858,Sao Paulo,SC,Returning
+C00859,Florianopolis,RS,Returning
+C00860,Brasilia,PR,Returning
+C00861,Recife,RJ,Returning
+C00862,Recife,PR,Loyal
+C00863,Rio de Janeiro,RS,New
+C00864,Goiania,SP,New
+C00865,Brasilia,MG,New
+C00866,Florianopolis,BA,Loyal
+C00867,Brasilia,RS,New
+C00868,Brasilia,PE,Returning
+C00869,Curitiba,PR,Returning
+C00870,Sao Paulo,PE,Loyal
+C00871,Curitiba,SC,New
+C00872,Belo Horizonte,SP,Returning
+C00873,Rio de Janeiro,MG,Loyal
+C00874,Rio de Janeiro,GO,New
+C00875,Florianopolis,BA,Returning
+C00876,Salvador,RS,New
+C00877,Salvador,BA,Returning
+C00878,Goiania,PE,Returning
+C00879,Salvador,RS,New
+C00880,Florianopolis,SP,New
+C00881,Sao Paulo,RS,New
+C00882,Brasilia,PE,New
+C00883,Curitiba,GO,Returning
+C00884,Rio de Janeiro,DF,New
+C00885,Brasilia,PE,New
+C00886,Goiania,RJ,Returning
+C00887,Sao Paulo,MG,Returning
+C00888,Rio de Janeiro,SP,Returning
+C00889,Sao Paulo,SP,Loyal
+C00890,Belo Horizonte,DF,New
+C00891,Sao Paulo,PE,Returning
+C00892,Goiania,RJ,New
+C00893,Salvador,GO,Returning
+C00894,Recife,BA,Loyal
+C00895,Goiania,SP,Returning
+C00896,Florianopolis,PE,Returning
+C00897,Salvador,DF,Returning
+C00898,Sao Paulo,BA,New
+C00899,Sao Paulo,GO,Returning
+C00900,Florianopolis,RS,Returning
+C00901,Sao Paulo,GO,Loyal
+C00902,Sao Paulo,PR,Returning
+C00903,Belo Horizonte,PE,New
+C00904,Brasilia,SP,Returning
+C00905,Curitiba,RJ,New
+C00906,Goiania,PE,New
+C00907,Curitiba,MG,New
+C00908,Rio de Janeiro,RS,Returning
+C00909,Porto Alegre,GO,New
+C00910,Sao Paulo,RJ,New
+C00911,Goiania,BA,New
+C00912,Rio de Janeiro,MG,Loyal
+C00913,Porto Alegre,RJ,Returning
+C00914,Recife,PE,New
+C00915,Salvador,RJ,New
+C00916,Curitiba,SP,Returning
+C00917,Salvador,SC,New
+C00918,Goiania,DF,Returning
+C00919,Belo Horizonte,RJ,New
+C00920,Florianopolis,GO,Loyal
+C00921,Brasilia,BA,New
+C00922,Salvador,DF,Returning
+C00923,Curitiba,RJ,New
+C00924,Rio de Janeiro,PE,Loyal
+C00925,Belo Horizonte,SC,Loyal
+C00926,Recife,DF,Returning
+C00927,Salvador,RS,New
+C00928,Porto Alegre,PE,New
+C00929,Curitiba,SC,Returning
+C00930,Salvador,RJ,Returning
+C00931,Salvador,PE,New
+C00932,Florianopolis,GO,New
+C00933,Belo Horizonte,RS,New
+C00934,Florianopolis,BA,Returning
+C00935,Curitiba,RS,Returning
+C00936,Recife,BA,Returning
+C00937,Rio de Janeiro,PE,Returning
+C00938,Rio de Janeiro,DF,New
+C00939,Curitiba,MG,New
+C00940,Salvador,PE,New
+C00941,Florianopolis,PR,Returning
+C00942,Curitiba,GO,New
+C00943,Recife,GO,New
+C00944,Curitiba,PR,New
+C00945,Rio de Janeiro,PR,New
+C00946,Rio de Janeiro,PR,Returning
+C00947,Recife,DF,New
+C00948,Rio de Janeiro,RS,New
+C00949,Recife,MG,Returning
+C00950,Belo Horizonte,RS,New
+C00951,Sao Paulo,RJ,New
+C00952,Porto Alegre,RS,New
+C00953,Florianopolis,RJ,Returning
+C00954,Curitiba,SP,New
+C00955,Goiania,GO,Returning
+C00956,Florianopolis,SP,Loyal
+C00957,Curitiba,BA,Returning
+C00958,Florianopolis,GO,New
+C00959,Recife,GO,Returning
+C00960,Curitiba,PR,New
+C00961,Rio de Janeiro,RJ,New
+C00962,Curitiba,PE,Returning
+C00963,Brasilia,DF,New
+C00964,Belo Horizonte,SC,New
+C00965,Recife,SP,New
+C00966,Salvador,SP,New
+C00967,Florianopolis,RS,New
+C00968,Porto Alegre,RJ,Returning
+C00969,Recife,DF,Loyal
+C00970,Sao Paulo,MG,New
+C00971,Belo Horizonte,MG,Returning
+C00972,Curitiba,PE,New
+C00973,Curitiba,DF,New
+C00974,Curitiba,MG,New
+C00975,Rio de Janeiro,RS,New
+C00976,Belo Horizonte,BA,New
+C00977,Sao Paulo,SC,New
+C00978,Salvador,PE,New
+C00979,Porto Alegre,DF,Returning
+C00980,Salvador,PE,New
+C00981,Salvador,SP,New
+C00982,Goiania,MG,New
+C00983,Salvador,BA,Returning
+C00984,Florianopolis,SP,New
+C00985,Salvador,RS,Returning
+C00986,Florianopolis,RJ,New
+C00987,Florianopolis,PE,New
+C00988,Porto Alegre,SP,Loyal
+C00989,Belo Horizonte,RJ,New
+C00990,Goiania,RJ,New
+C00991,Porto Alegre,RJ,New
+C00992,Salvador,BA,Loyal
+C00993,Rio de Janeiro,RS,Returning
+C00994,Curitiba,PE,Returning
+C00995,Salvador,MG,Loyal
+C00996,Florianopolis,BA,New
+C00997,Salvador,SC,Loyal
+C00998,Porto Alegre,SC,New
+C00999,Recife,GO,Returning
+C01000,Salvador,MG,New
+C01001,Brasilia,BA,New
+C01002,Goiania,DF,Loyal
+C01003,Salvador,DF,New
+C01004,Brasilia,SC,Loyal
+C01005,Rio de Janeiro,SC,New
+C01006,Recife,DF,Returning
+C01007,Brasilia,SC,Loyal
+C01008,Salvador,PE,New
+C01009,Goiania,RJ,Loyal
+C01010,Salvador,RS,Returning
+C01011,Belo Horizonte,RJ,Returning
+C01012,Goiania,SP,New
+C01013,Belo Horizonte,PR,Returning
+C01014,Porto Alegre,MG,Returning
+C01015,Salvador,PR,New
+C01016,Brasilia,PR,New
+C01017,Porto Alegre,SC,New
+C01018,Curitiba,PE,Loyal
+C01019,Sao Paulo,DF,New
+C01020,Rio de Janeiro,RS,Returning
+C01021,Sao Paulo,RS,Loyal
+C01022,Sao Paulo,GO,New
+C01023,Brasilia,RJ,New
+C01024,Brasilia,BA,Returning
+C01025,Brasilia,PR,New
+C01026,Sao Paulo,RJ,Returning
+C01027,Sao Paulo,SC,Returning
+C01028,Belo Horizonte,RS,Returning
+C01029,Salvador,RJ,New
+C01030,Porto Alegre,SC,Returning
+C01031,Curitiba,RJ,Returning
+C01032,Rio de Janeiro,SC,New
+C01033,Goiania,RJ,Returning
+C01034,Porto Alegre,PR,Loyal
+C01035,Sao Paulo,DF,Returning
+C01036,Goiania,MG,New
+C01037,Recife,GO,New
+C01038,Sao Paulo,GO,New
+C01039,Curitiba,PE,New
+C01040,Brasilia,RJ,New
+C01041,Goiania,GO,Loyal
+C01042,Brasilia,PE,New
+C01043,Curitiba,GO,Returning
+C01044,Porto Alegre,RJ,New
+C01045,Goiania,DF,New
+C01046,Rio de Janeiro,RJ,New
+C01047,Belo Horizonte,BA,New
+C01048,Florianopolis,PR,Returning
+C01049,Florianopolis,BA,Loyal
+C01050,Rio de Janeiro,BA,Loyal
+C01051,Salvador,SP,New
+C01052,Porto Alegre,BA,Returning
+C01053,Salvador,PE,New
+C01054,Recife,PR,Loyal
+C01055,Sao Paulo,MG,Returning
+C01056,Recife,PE,New
+C01057,Curitiba,SP,New
+C01058,Goiania,PR,New
+C01059,Curitiba,BA,New
+C01060,Porto Alegre,PR,Loyal
+C01061,Goiania,PE,Returning
+C01062,Florianopolis,PR,Loyal
+C01063,Rio de Janeiro,PE,New
+C01064,Goiania,SP,Returning
+C01065,Goiania,GO,New
+C01066,Porto Alegre,BA,Returning
+C01067,Recife,MG,New
+C01068,Florianopolis,MG,New
+C01069,Porto Alegre,GO,Returning
+C01070,Sao Paulo,SC,New
+C01071,Florianopolis,SC,New
+C01072,Belo Horizonte,SP,Returning
+C01073,Goiania,BA,New
+C01074,Salvador,PE,Loyal
+C01075,Curitiba,SP,Returning
+C01076,Rio de Janeiro,PR,Returning
+C01077,Goiania,PR,Returning
+C01078,Rio de Janeiro,DF,Returning
+C01079,Curitiba,MG,Returning
+C01080,Brasilia,PR,Loyal
+C01081,Recife,GO,Returning
+C01082,Recife,SP,New
+C01083,Recife,DF,New
+C01084,Salvador,DF,Returning
+C01085,Belo Horizonte,GO,New
+C01086,Brasilia,SC,New
+C01087,Brasilia,GO,New
+C01088,Recife,GO,Returning
+C01089,Florianopolis,PE,New
+C01090,Rio de Janeiro,PR,Returning
+C01091,Salvador,PR,Returning
+C01092,Curitiba,SC,Returning
+C01093,Brasilia,RJ,New
+C01094,Porto Alegre,DF,Returning
+C01095,Porto Alegre,GO,Returning
+C01096,Sao Paulo,SC,New
+C01097,Brasilia,RS,Returning
+C01098,Goiania,RS,New
+C01099,Sao Paulo,PR,Loyal
+C01100,Curitiba,SC,New
+C01101,Curitiba,GO,Returning
+C01102,Curitiba,SC,Returning
+C01103,Recife,PE,New
+C01104,Rio de Janeiro,PE,Returning
+C01105,Porto Alegre,GO,New
+C01106,Rio de Janeiro,RS,Returning
+C01107,Belo Horizonte,BA,Returning
+C01108,Recife,PR,New
+C01109,Recife,SC,New
+C01110,Sao Paulo,DF,Returning
+C01111,Florianopolis,RS,New
+C01112,Belo Horizonte,BA,Loyal
+C01113,Rio de Janeiro,SP,Returning
+C01114,Belo Horizonte,GO,Returning
+C01115,Rio de Janeiro,PR,New
+C01116,Curitiba,PR,Returning
+C01117,Recife,BA,Loyal
+C01118,Salvador,MG,New
+C01119,Goiania,BA,New
+C01120,Curitiba,GO,New
+C01121,Sao Paulo,RS,New
+C01122,Sao Paulo,RJ,Returning
+C01123,Belo Horizonte,RS,New
+C01124,Belo Horizonte,RJ,Returning
+C01125,Brasilia,RS,New
+C01126,Brasilia,SC,New
+C01127,Brasilia,RJ,New
+C01128,Florianopolis,GO,Loyal
+C01129,Salvador,MG,Returning
+C01130,Florianopolis,DF,New
+C01131,Curitiba,GO,Returning
+C01132,Florianopolis,MG,New
+C01133,Goiania,BA,New
+C01134,Goiania,RJ,New
+C01135,Florianopolis,SP,Loyal
+C01136,Sao Paulo,PE,Returning
+C01137,Goiania,DF,Returning
+C01138,Porto Alegre,RJ,New
+C01139,Goiania,MG,New
+C01140,Salvador,RJ,Returning
+C01141,Brasilia,RS,New
+C01142,Porto Alegre,MG,Loyal
+C01143,Recife,RS,Returning
+C01144,Brasilia,BA,New
+C01145,Porto Alegre,RJ,Returning
+C01146,Curitiba,DF,Loyal
+C01147,Salvador,GO,New
+C01148,Goiania,GO,Returning
+C01149,Florianopolis,RJ,Loyal
+C01150,Brasilia,GO,New
+C01151,Porto Alegre,DF,Loyal
+C01152,Salvador,RJ,New
+C01153,Curitiba,GO,Returning
+C01154,Recife,RS,Returning
+C01155,Porto Alegre,GO,Returning
+C01156,Salvador,PR,Returning
+C01157,Rio de Janeiro,DF,Returning
+C01158,Brasilia,RJ,New
+C01159,Porto Alegre,RS,New
+C01160,Porto Alegre,MG,New
+C01161,Salvador,MG,Returning
+C01162,Curitiba,RS,New
+C01163,Brasilia,RS,New
+C01164,Salvador,RJ,Loyal
+C01165,Salvador,GO,New
+C01166,Rio de Janeiro,BA,New
+C01167,Sao Paulo,DF,New
+C01168,Porto Alegre,GO,New
+C01169,Recife,RJ,Returning
+C01170,Recife,SP,New
+C01171,Florianopolis,PR,New
+C01172,Florianopolis,PR,Loyal
+C01173,Porto Alegre,MG,Returning
+C01174,Rio de Janeiro,GO,Returning
+C01175,Sao Paulo,BA,Loyal
+C01176,Porto Alegre,GO,Loyal
+C01177,Porto Alegre,RJ,New
+C01178,Rio de Janeiro,DF,Returning
+C01179,Belo Horizonte,MG,Returning
+C01180,Sao Paulo,PR,New
+C01181,Florianopolis,PR,New
+C01182,Recife,DF,New
+C01183,Florianopolis,MG,Returning
+C01184,Curitiba,MG,Returning
+C01185,Curitiba,RS,Returning
+C01186,Porto Alegre,RS,New
+C01187,Rio de Janeiro,RJ,New
+C01188,Salvador,RJ,New
+C01189,Salvador,MG,Returning
+C01190,Sao Paulo,PR,Loyal
+C01191,Curitiba,RS,Loyal
+C01192,Belo Horizonte,RS,Loyal
+C01193,Rio de Janeiro,GO,Loyal
+C01194,Goiania,MG,Loyal
+C01195,,PE,New
+C01196,Florianopolis,GO,New
+C01197,Goiania,RJ,New
+C01198,Recife,RS,New
+C01199,Brasilia,RJ,New
+C01200,Florianopolis,MG,New
+C01201,Brasilia,RS,Loyal
+C01202,Curitiba,RJ,New
+C01203,Recife,SP,Loyal
+C01204,Goiania,PR,Returning
+C01205,Florianopolis,GO,Returning
+C01206,Recife,RS,Returning
+C01207,Salvador,DF,New
+C01208,Goiania,RS,Returning
+C01209,Belo Horizonte,PE,New
+C01210,Recife,MG,Loyal
+C01211,Florianopolis,BA,New
+C01212,Goiania,GO,New
+C01213,Curitiba,SP,Returning
+C01214,Brasilia,PE,Returning
+C01215,Sao Paulo,RS,New
+C01216,Rio de Janeiro,PR,Returning
+C01217,Salvador,SC,New
+C01218,Goiania,SC,Returning
+C01219,Brasilia,SP,New
+C01220,Curitiba,DF,New
+C01221,Florianopolis,SC,New
+C01222,Salvador,PE,New
+C01223,Recife,PR,New
+C01224,Florianopolis,SC,New
+C01225,Curitiba,PR,New
+C01226,Recife,DF,New
+C01227,Rio de Janeiro,DF,Returning
+C01228,Recife,PE,New
+C01229,Rio de Janeiro,BA,Returning
+C01230,Belo Horizonte,GO,Loyal
+C01231,Brasilia,RS,New
+C01232,Goiania,PR,Loyal
+C01233,Recife,GO,New
+C01234,Goiania,SP,New
+C01235,Florianopolis,GO,Returning
+C01236,Porto Alegre,SP,Returning
+C01237,Sao Paulo,BA,Returning
+C01238,Rio de Janeiro,PR,New
+C01239,Belo Horizonte,PR,Returning
+C01240,Sao Paulo,PR,New
+C01241,Salvador,PR,New
+C01242,Goiania,PR,New
+C01243,Recife,PR,Loyal
+C01244,Curitiba,BA,New
+C01245,Brasilia,GO,Returning
+C01246,Recife,BA,Returning
+C01247,Brasilia,SC,Returning
+C01248,Curitiba,DF,Returning
+C01249,Porto Alegre,PE,Loyal
+C01250,Recife,RJ,New
+C01251,Belo Horizonte,GO,New
+C01252,Curitiba,MG,Returning
+C01253,Sao Paulo,RJ,New
+C01254,Goiania,GO,New
+C01255,Florianopolis,SP,New
+C01256,Sao Paulo,DF,New
+C01257,Belo Horizonte,GO,New
+C01258,Salvador,PE,New
+C01259,Salvador,SC,Loyal
+C01260,Brasilia,DF,New
+C01261,Belo Horizonte,RJ,Loyal
+C01262,Recife,DF,Loyal
+C01263,Curitiba,RJ,New
+C01264,Brasilia,RS,Returning
+C01265,Belo Horizonte,RJ,Returning
+C01266,Sao Paulo,PR,Returning
+C01267,Sao Paulo,GO,New
+C01268,Porto Alegre,MG,New
+C01269,Recife,DF,New
+C01270,Sao Paulo,SC,Returning
+C01271,Porto Alegre,SC,Loyal
+C01272,Rio de Janeiro,PE,Returning
+C01273,Recife,PR,Returning
+C01274,Florianopolis,RS,Loyal
+C01275,Goiania,PE,Returning
+C01276,Goiania,BA,New
+C01277,,SC,Loyal
+C01278,Goiania,MG,New
+C01279,Sao Paulo,MG,New
+C01280,Brasilia,RJ,Returning
+C01281,Goiania,MG,Loyal
+C01282,Goiania,RJ,New
+C01283,Porto Alegre,GO,Returning
+C01284,Brasilia,SP,New
+C01285,Porto Alegre,SC,New
+C01286,Sao Paulo,PE,New
+C01287,Recife,GO,Returning
+C01288,Belo Horizonte,PR,Loyal
+C01289,Rio de Janeiro,SP,New
+C01290,Florianopolis,DF,New
+C01291,Belo Horizonte,SP,New
+C01292,Brasilia,SC,New
+C01293,Curitiba,SC,Returning
+C01294,Sao Paulo,RJ,Returning
+C01295,Recife,GO,Returning
+C01296,Salvador,RJ,New
+C01297,Belo Horizonte,MG,Returning
+C01298,Florianopolis,DF,New
+C01299,Salvador,PE,New
+C01300,Sao Paulo,MG,Loyal
+C01301,Goiania,PE,Returning
+C01302,Curitiba,PE,Loyal
+C01303,Florianopolis,GO,Loyal
+C01304,Brasilia,RJ,Returning
+C01305,Florianopolis,MG,Loyal
+C01306,Florianopolis,SC,New
+C01307,Belo Horizonte,PE,New
+C01308,Belo Horizonte,DF,New
+C01309,Curitiba,PR,New
+C01310,Brasilia,MG,New
+C01311,Salvador,PE,New
+C01312,Porto Alegre,MG,Returning
+C01313,Goiania,RS,Returning
+C01314,Brasilia,PE,Returning
+C01315,Recife,BA,New
+C01316,Belo Horizonte,MG,Returning
+C01317,Goiania,SP,New
+C01318,Salvador,PR,New
+C01319,Curitiba,PE,New
+C01320,Porto Alegre,PR,New
+C01321,Rio de Janeiro,SC,New
+C01322,Belo Horizonte,MG,Returning
+C01323,Salvador,GO,Returning
+C01324,Brasilia,GO,Returning
+C01325,Brasilia,SC,New
+C01326,Rio de Janeiro,GO,Returning
+C01327,Florianopolis,BA,Returning
+C01328,Sao Paulo,RS,New
+C01329,Florianopolis,GO,Returning
+C01330,Porto Alegre,DF,Returning
+C01331,Curitiba,DF,New
+C01332,Goiania,MG,New
+C01333,Curitiba,SC,Returning
+C01334,Brasilia,SP,New
+C01335,Salvador,BA,New
+C01336,Recife,BA,New
+C01337,Florianopolis,RS,Loyal
+C01338,Belo Horizonte,PE,New
+C01339,Goiania,DF,New
+C01340,Curitiba,SP,New
+C01341,Salvador,MG,Loyal
+C01342,Rio de Janeiro,MG,Returning
+C01343,Rio de Janeiro,DF,Loyal
+C01344,Salvador,BA,New
+C01345,Rio de Janeiro,GO,New
+C01346,Recife,DF,Returning
+C01347,Brasilia,GO,New
+C01348,Goiania,SP,Returning
+C01349,Goiania,RJ,Loyal
+C01350,Salvador,RS,New
+C01351,Sao Paulo,RS,Loyal
+C01352,Porto Alegre,GO,Returning
+C01353,Curitiba,RJ,New
+C01354,Recife,RS,Returning
+C01355,Belo Horizonte,MG,New
+C01356,Curitiba,RJ,Returning
+C01357,Porto Alegre,RJ,New
+C01358,Rio de Janeiro,RJ,New
+C01359,Rio de Janeiro,BA,Returning
+C01360,Porto Alegre,PR,New
+C01361,Sao Paulo,PR,New
+C01362,Sao Paulo,PR,Returning
+C01363,Porto Alegre,GO,New
+C01364,Belo Horizonte,DF,New
+C01365,Salvador,BA,New
+C01366,Sao Paulo,SC,New
+C01367,Porto Alegre,GO,New
+C01368,Curitiba,SC,Returning
+C01369,Recife,RJ,Loyal
+C01370,Florianopolis,PE,New
+C01371,Brasilia,RJ,Loyal
+C01372,Porto Alegre,PR,Returning
+C01373,Curitiba,SC,Returning
+C01374,Curitiba,PR,Returning
+C01375,Brasilia,MG,Returning
+C01376,Recife,PE,Returning
+C01377,Recife,SP,Returning
+C01378,Goiania,MG,Returning
+C01379,Salvador,PE,New
+C01380,Salvador,GO,New
+C01381,Recife,SP,Returning
+C01382,Belo Horizonte,GO,New
+C01383,Porto Alegre,PE,New
+C01384,Brasilia,SP,New
+C01385,Porto Alegre,PR,New
+C01386,Belo Horizonte,PR,Returning
+C01387,Salvador,RJ,Returning
+C01388,Porto Alegre,MG,New
+C01389,Brasilia,RJ,New
+C01390,Recife,RJ,New
+C01391,Porto Alegre,PR,New
+C01392,Salvador,PR,Returning
+C01393,Recife,MG,Returning
+C01394,Goiania,MG,Returning
+C01395,Belo Horizonte,RJ,Returning
+C01396,Salvador,GO,Loyal
+C01397,Florianopolis,MG,Returning
+C01398,Florianopolis,PE,Returning
+C01399,Sao Paulo,BA,New
+C01400,Belo Horizonte,DF,New
+C01401,Brasilia,SC,Loyal
+C01402,Belo Horizonte,MG,New
+C01403,Belo Horizonte,SC,New
+C01404,Porto Alegre,MG,Loyal
+C01405,Rio de Janeiro,RJ,Returning
+C01406,Rio de Janeiro,MG,New
+C01407,Porto Alegre,MG,New
+C01408,Brasilia,RJ,New
+C01409,Sao Paulo,SP,Returning
+C01410,Belo Horizonte,PE,New
+C01411,Sao Paulo,BA,Loyal
+C01412,Salvador,PR,Loyal
+C01413,Belo Horizonte,PE,Returning
+C01414,Goiania,MG,Returning
+C01415,Salvador,PR,New
+C01416,Goiania,DF,New
+C01417,Florianopolis,SC,Returning
+C01418,Curitiba,RS,New
+C01419,Brasilia,MG,New
+C01420,Curitiba,SP,New
+C01421,Recife,SP,New
+C01422,Recife,RJ,New
+C01423,Salvador,GO,Returning
+C01424,Florianopolis,SC,Returning
+C01425,Belo Horizonte,PR,Returning
+C01426,Brasilia,GO,Returning
+C01427,Florianopolis,RJ,New
+C01428,Recife,MG,Returning
+C01429,Belo Horizonte,RS,Returning
+C01430,Goiania,PE,New
+C01431,Curitiba,SC,Loyal
+C01432,Rio de Janeiro,DF,New
+C01433,Rio de Janeiro,MG,New
+C01434,Salvador,DF,New
+C01435,Porto Alegre,SP,New
+C01436,Rio de Janeiro,MG,New
+C01437,Curitiba,BA,Returning
+C01438,Florianopolis,SP,Loyal
+C01439,Porto Alegre,DF,New
+C01440,Recife,DF,Returning
+C01441,Goiania,BA,New
+C01442,Salvador,RS,Returning
+C01443,Recife,SP,New
+C01444,Curitiba,SC,New
+C01445,Rio de Janeiro,BA,Returning
+C01446,Sao Paulo,GO,Returning
+C01447,Recife,SC,Returning
+C01448,Recife,RJ,Returning
+C01449,Goiania,RJ,Returning
+C01450,Rio de Janeiro,GO,New
+C01451,Belo Horizonte,RJ,New
+C01452,Sao Paulo,PE,New
+C01453,Sao Paulo,RJ,New
+C01454,Belo Horizonte,GO,New
+C01455,Salvador,PE,Returning
+C01456,Sao Paulo,PR,New
+C01457,Recife,SP,Returning
+C01458,Curitiba,DF,Returning
+C01459,Belo Horizonte,RJ,Returning
+C01460,Salvador,BA,Returning
+C01461,Goiania,PE,New
+C01462,Porto Alegre,GO,New
+C01463,Sao Paulo,SP,Returning
+C01464,Sao Paulo,DF,Returning
+C01465,Brasilia,RJ,New
+C01466,Rio de Janeiro,GO,New
+C01467,Florianopolis,SC,Returning
+C01468,Porto Alegre,MG,Returning
+C01469,Goiania,PR,New
+C01470,Sao Paulo,RJ,New
+C01471,Brasilia,PE,Loyal
+C01472,Florianopolis,MG,New
+C01473,Curitiba,RS,Loyal
+C01474,Belo Horizonte,BA,New
+C01475,Recife,SC,Returning
+C01476,Porto Alegre,BA,New
+C01477,Curitiba,BA,New
+C01478,Porto Alegre,BA,Loyal
+C01479,Belo Horizonte,DF,New
+C01480,Curitiba,RS,Loyal
+C01481,Rio de Janeiro,DF,New
+C01482,Sao Paulo,GO,Loyal
+C01483,Belo Horizonte,PE,Loyal
+C01484,Rio de Janeiro,PE,Returning
+C01485,Curitiba,GO,New
+C01486,Brasilia,MG,Returning
+C01487,Rio de Janeiro,GO,Returning
+C01488,Sao Paulo,GO,Loyal
+C01489,Rio de Janeiro,MG,New
+C01490,Salvador,SC,New
+C01491,Belo Horizonte,MG,New
+C01492,Curitiba,BA,Returning
+C01493,Sao Paulo,GO,Loyal
+C01494,Porto Alegre,RJ,New
+C01495,Curitiba,RS,Returning
+C01496,Curitiba,GO,Loyal
+C01497,Salvador,PR,New
+C01498,Goiania,PE,New
+C01499,Curitiba,SP,Returning
+C01500,Brasilia,GO,Returning
+C01501,Salvador,DF,New
+C01502,Belo Horizonte,PE,Returning
+C01503,Belo Horizonte,RJ,Returning
+C01504,Porto Alegre,PE,Loyal
+C01505,Salvador,RS,Loyal
+C01506,Belo Horizonte,RS,Returning
+C01507,Recife,RS,Returning
+C01508,Curitiba,SC,New
+C01509,Brasilia,SC,Returning
+C01510,Florianopolis,PR,New
+C01511,Porto Alegre,SP,Returning
+C01512,Belo Horizonte,PE,New
+C01513,Goiania,MG,Returning
+C01514,Porto Alegre,SP,New
+C01515,Belo Horizonte,BA,New
+C01516,Recife,PR,New
+C01517,Curitiba,SC,Returning
+C01518,Sao Paulo,DF,Returning
+C01519,Curitiba,SP,New
+C01520,Curitiba,MG,Loyal
+C01521,Brasilia,BA,Loyal
+C01522,Goiania,GO,New
+C01523,Rio de Janeiro,SC,Returning
+C01524,Rio de Janeiro,RS,New
+C01525,Florianopolis,SC,New
+C01526,Sao Paulo,PE,Returning
+C01527,Porto Alegre,PR,New
+C01528,Rio de Janeiro,DF,Loyal
+C01529,Sao Paulo,GO,Loyal
+C01530,Recife,RS,Returning
+C01531,Sao Paulo,MG,Returning
+C01532,Sao Paulo,GO,Returning
+C01533,Recife,MG,Loyal
+C01534,Rio de Janeiro,RS,New
+C01535,Brasilia,MG,New
+C01536,Sao Paulo,SC,Returning
+C01537,Rio de Janeiro,MG,New
+C01538,Rio de Janeiro,SC,New
+C01539,Goiania,PE,New
+C01540,Florianopolis,DF,Returning
+C01541,Curitiba,PE,New
+C01542,Belo Horizonte,SP,New
+C01543,Sao Paulo,PR,New
+C01544,Salvador,MG,New
+C01545,Belo Horizonte,PE,Loyal
+C01546,Salvador,GO,New
+C01547,Florianopolis,RS,Returning
+C01548,Brasilia,BA,Returning
+C01549,Curitiba,SC,New
+C01550,Sao Paulo,PR,Returning
+C01551,Belo Horizonte,PR,Returning
+C01552,Brasilia,SP,Returning
+C01553,Salvador,PR,New
+C01554,Florianopolis,RS,New
+C01555,Curitiba,DF,Loyal
+C01556,Rio de Janeiro,DF,Returning
+C01557,Brasilia,GO,Loyal
+C01558,Goiania,SP,Loyal
+C01559,Recife,DF,New
+C01560,Brasilia,RS,Returning
+C01561,Belo Horizonte,PR,New
+C01562,Belo Horizonte,PE,Returning
+C01563,Belo Horizonte,DF,New
+C01564,Recife,SP,New
+C01565,Salvador,RS,Returning
+C01566,Curitiba,GO,Returning
+C01567,Recife,BA,Returning
+C01568,Florianopolis,MG,New
+C01569,Recife,BA,New
+C01570,Recife,DF,Loyal
+C01571,Sao Paulo,MG,New
+C01572,Porto Alegre,GO,New
+C01573,Goiania,GO,Returning
+C01574,Brasilia,DF,New
+C01575,Rio de Janeiro,MG,Returning
+C01576,Porto Alegre,MG,New
+C01577,Salvador,BA,Returning
+C01578,Goiania,BA,Loyal
+C01579,Rio de Janeiro,PR,Loyal
+C01580,Florianopolis,GO,Returning
+C01581,Belo Horizonte,GO,New
+C01582,Belo Horizonte,MG,Returning
+C01583,Salvador,GO,Returning
+C01584,Curitiba,MG,Returning
+C01585,Florianopolis,PR,Returning
+C01586,Porto Alegre,SP,Returning
+C01587,Brasilia,RS,Returning
+C01588,Sao Paulo,PE,Returning
+C01589,Brasilia,PR,New
+C01590,Sao Paulo,GO,Returning
+C01591,Goiania,RJ,Returning
+C01592,Porto Alegre,SC,New
+C01593,Porto Alegre,RS,Loyal
+C01594,Sao Paulo,GO,Returning
+C01595,Goiania,PE,New
+C01596,Rio de Janeiro,BA,Returning
+C01597,Florianopolis,RJ,Returning
+C01598,Goiania,PR,Returning
+C01599,Brasilia,RJ,New
+C01600,Goiania,PR,Loyal
+C01601,Porto Alegre,SP,New
+C01602,Goiania,SC,Returning
+C01603,Brasilia,RS,New
+C01604,Porto Alegre,MG,Returning
+C01605,Rio de Janeiro,SP,Returning
+C01606,Brasilia,DF,Returning
+C01607,Rio de Janeiro,DF,Returning
+C01608,Salvador,DF,Returning
+C01609,Belo Horizonte,SP,Returning
+C01610,Rio de Janeiro,RS,New
+C01611,Goiania,PE,Loyal
+C01612,Rio de Janeiro,BA,Returning
+C01613,Florianopolis,RJ,Loyal
+C01614,Florianopolis,RJ,Loyal
+C01615,Sao Paulo,MG,Loyal
+C01616,Rio de Janeiro,PE,Returning
+C01617,Goiania,RJ,Returning
+C01618,Salvador,PE,New
+C01619,Rio de Janeiro,SC,Returning
+C01620,Recife,PE,Returning
+C01621,Belo Horizonte,DF,Returning
+C01622,Sao Paulo,RS,Loyal
+C01623,Recife,DF,New
+C01624,Sao Paulo,RJ,New
+C01625,Salvador,MG,Returning
+C01626,Recife,MG,New
+C01627,Salvador,RJ,New
+C01628,Salvador,SP,New
+C01629,Porto Alegre,RJ,Returning
+C01630,Rio de Janeiro,RJ,Returning
+C01631,Salvador,RS,New
+C01632,Brasilia,SP,New
+C01633,Sao Paulo,SP,New
+C01634,Brasilia,PE,New
+C01635,Curitiba,SP,Returning
+C01636,Salvador,SP,Returning
+C01637,Rio de Janeiro,SP,New
+C01638,Florianopolis,RJ,Returning
+C01639,Rio de Janeiro,BA,New
+C01640,Belo Horizonte,DF,New
+C01641,Goiania,GO,Loyal
+C01642,Sao Paulo,BA,Returning
+C01643,Curitiba,SP,Loyal
+C01644,Salvador,GO,New
+C01645,Rio de Janeiro,SP,New
+C01646,Belo Horizonte,SC,New
+C01647,Porto Alegre,PR,Returning
+C01648,Florianopolis,DF,Loyal
+C01649,Recife,RS,New
+C01650,Brasilia,SC,Loyal
+C01651,Rio de Janeiro,PR,Loyal
+C01652,Sao Paulo,BA,Returning
+C01653,Sao Paulo,PE,New
+C01654,Salvador,GO,Returning
+C01655,Rio de Janeiro,PR,New
+C01656,Belo Horizonte,PR,Returning
+C01657,Brasilia,GO,Returning
+C01658,Brasilia,RS,Loyal
+C01659,Brasilia,RJ,Returning
+C01660,Belo Horizonte,PR,Returning
+C01661,Florianopolis,SP,Returning
+C01662,Florianopolis,RJ,Returning
+C01663,Rio de Janeiro,PR,Loyal
+C01664,Salvador,GO,New
+C01665,Salvador,GO,Loyal
+C01666,Porto Alegre,MG,Returning
+C01667,Goiania,PR,Loyal
+C01668,Florianopolis,RJ,Returning
+C01669,Salvador,GO,Returning
+C01670,Goiania,MG,New
+C01671,Goiania,GO,Returning
+C01672,Salvador,DF,New
+C01673,Belo Horizonte,SC,New
+C01674,Goiania,RS,New
+C01675,Goiania,PE,New
+C01676,Recife,SC,New
+C01677,Rio de Janeiro,SC,Returning
+C01678,Curitiba,DF,New
+C01679,Recife,DF,Returning
+C01680,Salvador,SP,New
+C01681,Recife,DF,Returning
+C01682,Sao Paulo,GO,Returning
+C01683,Sao Paulo,MG,New
+C01684,Goiania,RS,Returning
+C01685,Porto Alegre,GO,Loyal
+C01686,Salvador,MG,Returning
+C01687,Curitiba,PR,New
+C01688,Curitiba,SC,Returning
+C01689,Recife,SC,Returning
+C01690,Sao Paulo,PE,New
+C01691,Goiania,RJ,Returning
+C01692,Brasilia,MG,New
+C01693,Florianopolis,PE,Returning
+C01694,Porto Alegre,BA,New
+C01695,Rio de Janeiro,MG,New
+C01696,Florianopolis,MG,Loyal
+C01697,Curitiba,RS,Loyal
+C01698,Rio de Janeiro,BA,Loyal
+C01699,Porto Alegre,MG,Loyal
+C01700,Recife,SC,New
+C01701,Belo Horizonte,PR,New
+C01702,Rio de Janeiro,SC,New
+C01703,Florianopolis,RJ,Returning
+C01704,Rio de Janeiro,SC,New
+C01705,Recife,PE,Loyal
+C01706,Brasilia,RJ,New
+C01707,Recife,RS,New
+C01708,Recife,SC,New
+C01709,Belo Horizonte,SC,New
+C01710,Belo Horizonte,SC,New
+C01711,Porto Alegre,BA,Returning
+C01712,Curitiba,SC,New
+C01713,Brasilia,SC,Returning
+C01714,Goiania,SP,Loyal
+C01715,Florianopolis,GO,Returning
+C01716,Brasilia,PR,Returning
+C01717,Florianopolis,SP,New
+C01718,Porto Alegre,PR,New
+C01719,Curitiba,PR,New
+C01720,Salvador,SP,Loyal
+C01721,Sao Paulo,PE,Returning
+C01722,Goiania,MG,New
+C01723,Florianopolis,RS,New
+C01724,Goiania,PR,Returning
+C01725,Salvador,DF,Returning
+C01726,Goiania,GO,Returning
+C01727,Recife,GO,Loyal
+C01728,Salvador,MG,Returning
+C01729,Curitiba,DF,Returning
+C01730,Rio de Janeiro,DF,New
+C01731,Goiania,PR,New
+C01732,Recife,BA,Loyal
+C01733,Florianopolis,SP,Returning
+C01734,Brasilia,GO,New
+C01735,Brasilia,PE,Returning
+C01736,Goiania,PR,New
+C01737,Salvador,BA,Returning
+C01738,Sao Paulo,PR,New
+C01739,Sao Paulo,SP,Returning
+C01740,Belo Horizonte,SC,Returning
+C01741,Curitiba,GO,New
+C01742,Goiania,PE,New
+C01743,Curitiba,PE,Returning
+C01744,Sao Paulo,PR,New
+C01745,Belo Horizonte,PE,New
+C01746,Recife,BA,Returning
+C01747,Recife,SC,New
+C01748,Porto Alegre,SC,New
+C01749,Brasilia,PE,New
+C01750,Goiania,GO,Loyal
+C01751,Recife,RJ,New
+C01752,Brasilia,SP,New
+C01753,Florianopolis,PR,New
+C01754,Porto Alegre,BA,New
+C01755,Florianopolis,SC,New
+C01756,Porto Alegre,PR,New
+C01757,Porto Alegre,BA,New
+C01758,Florianopolis,PE,New
+C01759,Salvador,RS,Loyal
+C01760,Salvador,PR,New
+C01761,Porto Alegre,BA,New
+C01762,Curitiba,PR,Loyal
+C01763,Sao Paulo,PE,Loyal
+C01764,Florianopolis,PE,Returning
+C01765,Salvador,BA,New
+C01766,Recife,PR,New
+C01767,Salvador,BA,New
+C01768,Curitiba,RJ,New
+C01769,Sao Paulo,PR,New
+C01770,Rio de Janeiro,MG,Returning
+C01771,Porto Alegre,RJ,New
+C01772,Porto Alegre,SP,Returning
+C01773,Porto Alegre,BA,New
+C01774,Porto Alegre,SP,New
+C01775,Goiania,SC,Returning
+C01776,Rio de Janeiro,PR,Loyal
+C01777,Porto Alegre,RS,New
+C01778,Rio de Janeiro,GO,Returning
+C01779,Porto Alegre,BA,New
+C01780,Florianopolis,GO,New
+C01781,Sao Paulo,GO,Returning
+C01782,Porto Alegre,SP,New
+C01783,Sao Paulo,MG,New
+C01784,Recife,BA,Returning
+C01785,Goiania,PE,New
+C01786,Belo Horizonte,RJ,New
+C01787,,RJ,New
+C01788,Sao Paulo,PE,Loyal
+C01789,Curitiba,PE,Returning
+C01790,Goiania,RJ,New
+C01791,Salvador,PR,New
+C01792,Brasilia,SC,Returning
+C01793,Porto Alegre,RJ,New
+C01794,Belo Horizonte,RS,Returning
+C01795,Curitiba,RS,Returning
+C01796,Belo Horizonte,SC,New
+C01797,Recife,RS,New
+C01798,Rio de Janeiro,PR,New
+C01799,Curitiba,MG,New
+C01800,Salvador,GO,New
+C01801,Sao Paulo,RJ,Loyal
+C01802,Curitiba,MG,New
+C01803,Curitiba,MG,Returning
+C01804,Belo Horizonte,PE,Returning
+C01805,Rio de Janeiro,PE,New
+C01806,Sao Paulo,BA,New
+C01807,Sao Paulo,RJ,New
+C01808,Curitiba,GO,Returning
+C01809,Sao Paulo,PR,New
+C01810,Recife,DF,Returning
+C01811,Belo Horizonte,RS,Loyal
+C01812,Florianopolis,PE,Returning
+C01813,Florianopolis,DF,Loyal
+C01814,Curitiba,MG,Returning
+C01815,Brasilia,GO,Loyal
+C01816,Rio de Janeiro,MG,Returning
+C01817,Belo Horizonte,RS,Returning
+C01818,Belo Horizonte,MG,Returning
+C01819,Rio de Janeiro,SC,Loyal
+C01820,Belo Horizonte,MG,New
+C01821,Porto Alegre,SC,Returning
+C01822,Goiania,BA,Returning
+C01823,Porto Alegre,GO,Loyal
+C01824,Brasilia,PE,New
+C01825,Goiania,SP,Returning
+C01826,Recife,PE,Returning
+C01827,Rio de Janeiro,RJ,Loyal
+C01828,Recife,BA,New
+C01829,Florianopolis,RS,Returning
+C01830,Recife,SC,Returning
+C01831,Porto Alegre,GO,Loyal
+C01832,Recife,DF,Loyal
+C01833,Salvador,PR,Returning
+C01834,Sao Paulo,PE,Returning
+C01835,Curitiba,RS,New
+C01836,Rio de Janeiro,MG,Loyal
+C01837,Recife,RS,New
+C01838,Porto Alegre,BA,Returning
+C01839,Belo Horizonte,SC,Returning
+C01840,Salvador,DF,New
+C01841,Curitiba,MG,New
+C01842,Sao Paulo,RS,New
+C01843,Brasilia,PE,Loyal
+C01844,Brasilia,PR,Returning
+C01845,Goiania,MG,New
+C01846,Florianopolis,PE,Returning
+C01847,Curitiba,PR,New
+C01848,Salvador,PE,Loyal
+C01849,Salvador,PE,New
+C01850,Rio de Janeiro,PE,New
+C01851,Sao Paulo,BA,New
+C01852,Belo Horizonte,GO,Returning
+C01853,Curitiba,PE,New
+C01854,Rio de Janeiro,MG,Returning
+C01855,Rio de Janeiro,SP,New
+C01856,Brasilia,RS,New
+C01857,Porto Alegre,SC,New
+C01858,Salvador,BA,New
+C01859,Salvador,SP,Loyal
+C01860,Goiania,BA,New
+C01861,Goiania,RJ,Loyal
+C01862,Belo Horizonte,BA,New
+C01863,Brasilia,BA,New
+C01864,Porto Alegre,SC,New
+C01865,Brasilia,PR,New
+C01866,Curitiba,PR,Returning
+C01867,Rio de Janeiro,SC,Returning
+C01868,Goiania,GO,New
+C01869,Sao Paulo,DF,Returning
+C01870,Goiania,RS,Returning
+C01871,Sao Paulo,PR,Loyal
+C01872,Belo Horizonte,RS,Loyal
+C01873,Florianopolis,BA,Returning
+C01874,Recife,RJ,Returning
+C01875,Curitiba,PR,Returning
+C01876,Rio de Janeiro,RJ,Returning
+C01877,Belo Horizonte,BA,Returning
+C01878,Brasilia,DF,New
+C01879,Goiania,PE,Returning
+C01880,Rio de Janeiro,PR,Loyal
+C01881,Porto Alegre,SP,New
+C01882,Belo Horizonte,MG,Returning
+C01883,Rio de Janeiro,RJ,Loyal
+C01884,Brasilia,GO,New
+C01885,Florianopolis,PE,Returning
+C01886,Rio de Janeiro,BA,Loyal
+C01887,Florianopolis,RJ,Loyal
+C01888,Curitiba,SP,New
+C01889,Sao Paulo,PE,New
+C01890,Curitiba,RS,Returning
+C01891,Rio de Janeiro,RJ,New
+C01892,Belo Horizonte,RJ,New
+C01893,Brasilia,MG,New
+C01894,Goiania,SC,New
+C01895,Rio de Janeiro,DF,Returning
+C01896,,MG,Returning
+C01897,Salvador,SC,Returning
+C01898,Brasilia,SP,Returning
+C01899,Goiania,SP,New
+C01900,Porto Alegre,SP,New
